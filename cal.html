@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cal.css">
+    <title>Calculator</title>
+</head>
+<body>
+
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="header">
+                <h1>CALCULATOR</h1>
+                <div class="display">
+                    <div id="display">0</div>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <!-- Row 1 -->
+                <button class="btn btn-clear" onclick="clear()">Clear</button>
+                <button class="btn btn-operation" onclick="performOperation('÷')">÷</button>
+                <button class="btn btn-operation" onclick="performOperation('×')">×</button>
+
+                <!-- Row 2 -->
+                <button class="btn btn-number" onclick="inputNumber('7')">7</button>
+                <button class="btn btn-number" onclick="inputNumber('8')">8</button>
+                <button class="btn btn-number" onclick="inputNumber('9')">9</button>
+                <button class="btn btn-operation" onclick="performOperation('-')">-</button>
+
+                <!-- Row 3 -->
+                <button class="btn btn-number" onclick="inputNumber('4')">4</button>
+                <button class="btn btn-number" onclick="inputNumber('5')">5</button>
+                <button class="btn btn-number" onclick="inputNumber('6')">6</button>
+                <button class="btn btn-operation" onclick="performOperation('+')">+</button>
+
+                <!-- Row 4 -->
+                <button class="btn btn-number" onclick="inputNumber('1')">1</button>
+                <button class="btn btn-number" onclick="inputNumber('2')">2</button>
+                <button class="btn btn-number" onclick="inputNumber('3')">3</button>
+                <button class="btn btn-equals" onclick="handleEquals()" id="equals">=</button>
+
+                <!-- Row 5 -->
+                <button class="btn btn-number btn-zero" onclick="inputNumber('0')">0</button>
+                <button class="btn btn-number" onclick="inputDecimal()">.</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="cal.js"></script>
+</body>
+</html>
